@@ -1,0 +1,10 @@
+
+streamlit
+mcp
+langchain
+langchain-ollama
+langgraph
+langchain-mcp-adapters
+python-dotenv
+pydantic
+aiosqlite
